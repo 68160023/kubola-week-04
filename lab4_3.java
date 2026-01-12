@@ -8,13 +8,13 @@ public class lab4_3 {
     public static void main(String[] args) {
 
         JFrame f = new JFrame();
-        f.setTitle("Hello program Phusit Phrommachat 68160163 N37");
+        f.setTitle("Hello program KUNRAT PARNKLIANG 68160023");
         f.setSize(500, 200);
         f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         f.setLayout(new BorderLayout());
 
         JPanel p1 = new JPanel();
-        p1.setBackground(Color.pink);
+        p1.setBackground(Color.green);
 
         JPanel p2 = new JPanel();
         p2.setBackground(Color.LIGHT_GRAY);

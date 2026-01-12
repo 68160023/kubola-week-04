@@ -18,7 +18,7 @@ public class lab4_7 {
         win.setLocationRelativeTo(null);
 
         JPanel panel = new JPanel();
-        panel.setBackground(Color.pink);
+        panel.setBackground(Color.lightGray);
 
         Font font = new Font("Serif", Font.PLAIN, 40);
 

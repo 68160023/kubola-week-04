@@ -19,7 +19,7 @@ public class lab4_5 {
         win.setBounds(100, 100, 500, 300);
 
         JPanel subwin = new JPanel();
-        subwin.setBackground(Color.ORANGE);
+        subwin.setBackground(Color.green);
 
         JLabel label1 = new JLabel(""+n1);
         label1.setSize(30, 40);
